@@ -1,0 +1,10 @@
+.DS_Store
+.env
+__pycache__/
+app/__pycache__/
+*.pyc
+
+credentials_oauth.json
+google_credentials.json
+token_drive.json
+temp_receipt.jpg
